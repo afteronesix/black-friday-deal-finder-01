@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TruePrice — Black Friday Deal Finder 2026</title>
+<meta name="description" content="27 real Black Friday deals, each checked by hand on 27 Nov 2026 against the store's own listing. Search, filter and sort — no inflated was-prices.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <div class="brand">
+      <span class="logo" aria-hidden="true">%</span>
+      <div>
+        <h1>TruePrice</h1>
+        <p>Black Friday deal finder &middot; every price checked by hand</p>
+      </div>
+    </div>
+    <div class="topmeta">
+      <span class="pill">Black Friday &middot; Fri 27 Nov 2026</span>
+      <span class="pill dim">Checked 19:35 WIB</span>
+    </div>
+  </div>
+</header>
+
+<main class="wrap" id="app">
+  <section class="hero" id="hero">
+    <h2>Real deals. Checked today. <span>No inflated &ldquo;was&rdquo; prices.</span></h2>
+    <p class="lede">27 Black Friday and Cyber Monday deals, each found and checked against the store&rsquo;s own listing on 27 November 2026. Every card shows the sale price, the usual price, the discount, when it was checked and an honest verdict: a real deal, a strong price, or a routine sale.</p>
+    <div class="stats" id="stats"></div>
+  </section>
+
+  <section class="toolbar" id="toolbar" aria-label="Search and filters">
+    <input id="q" type="search" placeholder="Search a product or store&hellip; e.g. dyson" aria-label="Search deals" autocomplete="off">
+    <select id="cat" aria-label="Filter by category"></select>
+    <select id="store" aria-label="Filter by store"></select>
+    <select id="disc" aria-label="Filter by discount">
+      <option value="0">Any discount</option>
+      <option value="25">25% off or more</option>
+      <option value="40">40% off or more</option>
+      <option value="50">50% off or more</option>
+    </select>
+    <select id="sort" aria-label="Sort deals">
+      <option value="score">Sort: best deal score</option>
+      <option value="pct">Sort: biggest % off</option>
+      <option value="save">Sort: most dollars saved</option>
+      <option value="price">Sort: lowest price</option>
+    </select>
+  </section>
+
+  <p class="count" id="count" role="status"></p>
+  <section class="grid" id="grid" aria-live="polite"></section>
+
+  <section class="detail" id="detail" hidden></section>
+
+  <section class="method">
+    <h3>How we checked</h3>
+    <p>Every deal on this page was found and checked by the agent that built this site on Black Friday, 27 November 2026, between 19:30 and 19:35 WIB. The sale price is what the store showed at that moment; the usual price is the store&rsquo;s own list price. The source named on each card is where the price was read — the store&rsquo;s Black Friday listing or a deals roundup naming the store. Prices can move: always check the store link before you buy. A &ldquo;real deal&rdquo; means a new low or a cut of 40% or more on a real price; &ldquo;strong price&rdquo; is a genuine saving that is not a record; &ldquo;routine sale&rdquo; is a small or frequent discount. Nothing here is invented, and no product image is borrowed from a store.</p>
+    <p class="fine">TruePrice is an independent deal finder built for the make.fun Black Friday bounty. It is not affiliated with Amazon, Best Buy, Walmart, Target, Disney or Apple. Store names are used only to say where each deal was found.</p>
+  </section>
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <span>TruePrice &middot; Black Friday 2026</span>
+    <span id="updated"></span>
+  </div>
+</footer>
+
+<script type="module" src="main.js"></script>
+</body>
+</html>
